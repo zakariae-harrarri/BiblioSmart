@@ -1,0 +1,13 @@
+# Secrets : ne jamais publier
+.env
+.env.*
+!.env.example
+
+# Dépendances et fichiers générés
+node_modules/
+vendor/
+dist/
+*.log
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
