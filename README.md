@@ -2,6 +2,43 @@
 
 Projet **React + Laravel API + MySQL** : 4 modules CRUD, deux types d'utilisateurs, un QR code pour chaque emprunt et **2 fonctionnalités d'intelligence artificielle** (API Google Gemini).
 
+## Aperçu de l'application
+
+### Connexion
+![Connexion](screenshots/01-login.png)
+
+### Côté admin (bibliothécaire)
+
+| Gestion des livres | Remplir une fiche avec l'IA |
+|---|---|
+| ![Livres](screenshots/02-livres.png) | ![IA fiche](screenshots/03-ia-fiche.png) |
+
+| Notifications des demandes | Emprunts avec filtres par statut |
+|---|---|
+| ![Notifications](screenshots/13-notifications.png) | ![Emprunts](screenshots/05-emprunts.png) |
+
+| Fiche d'emprunt avec QR code | Scanner un retour |
+|---|---|
+| ![Fiche QR](screenshots/04-fiche-qr.png) | ![Retour](screenshots/06-retour.png) |
+
+### Côté adhérent
+
+| Catalogue | Recommandations IA |
+|---|---|
+| ![Catalogue](screenshots/07-catalogue.png) | ![Recommandations](screenshots/08-recommandations.png) |
+
+| Reçu d'emprunt | Alerte sans recharger la page |
+|---|---|
+| ![Reçu](screenshots/15-recu.png) | ![Alerte](screenshots/18-alerte-adherent.png) |
+
+### Sur téléphone
+
+<p>
+  <img src="screenshots/09-mobile.png" alt="Version mobile" width="260">
+  &nbsp;&nbsp;
+  <img src="screenshots/20-tel-acceptee.png" alt="Notification sur téléphone" width="260">
+</p>
+
 ## Les utilisateurs
 
 | Rôle | Ce qu'il peut faire |
